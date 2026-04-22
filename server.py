@@ -193,6 +193,7 @@ def update_excel_cell(file_path: str, cell_coordinate: str, new_value: str, shee
     Updates the value of a specific single cell in an Excel (.xlsx) file.
     'cell_coordinate' must be a standard Excel reference (e.g., 'A1', 'B2', 'C10').
     If 'sheet_name' is provided, it updates that specific sheet, otherwise the active one.
+    If you need to calculate sums or averages, just write standard Excel formulas starting with '=' into the cells.
     """
     if not os.path.exists(file_path):
         return f"ERROR: File not found at path: {file_path}"

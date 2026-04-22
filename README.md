@@ -35,12 +35,12 @@ To use this with LM Studio or any MCP-compatible client, add the following to yo
   "mcpServers": {
     "excel-manager": {
       "command": "python",
-      "args": ["C:/path/to/your/project/main.py"]
+      "args": ["C:/path/to/your/project/server.py"]
     }
   }
 }
 ```
-*Note: Ensure you provide the absolute path to your main.py file.*
+*Note: Ensure you provide the absolute path to your server.py file.*
 
 ## Available Tools
 - list_excel_sheets: Lists all tabs in a file.
